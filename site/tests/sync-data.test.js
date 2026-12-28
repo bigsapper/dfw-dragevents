@@ -17,6 +17,11 @@ describe('sync data transformation helpers', () => {
   it('should parse fee strings into numbers', () => {
     expect(parseFee('$75 entry')).toBe(75);
     expect(parseFee('Buyback 30.50')).toBe(30.5);
+    expect(parseFee('Pro Mod: $2,500.00 per event ($1,000.00 deposit)')).toBe(2500);
+    expect(parseFee('$1,000 entry')).toBe(1000);
+    expect(parseFee('$1,250,000')).toBe(1250000);
+    expect(parseFee('$1500')).toBe(1500);
+    expect(parseFee('$20, 2 day pass')).toBe(20);
     expect(parseFee('contact track')).toBeNull();
     expect(parseFee(null)).toBeNull();
   });

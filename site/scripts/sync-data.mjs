@@ -215,8 +215,8 @@ export function parseFee(value) {
     return null;
   }
 
-  const match = value.match(/\$?\s*(\d+(?:\.\d+)?)/);
-  return match ? Number(match[1]) : null;
+  const match = value.match(/\$?\s*(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)/);
+  return match ? Number(match[1].replace(/,/g, '')) : null;
 }
 
 export function toStartDate(event) {
