@@ -18,5 +18,13 @@
   {
     "canonical": "Thunder Valley Raceway Park",
     "aliases": ["TVRP", "Thunder Valley Raceway", "Thunder Valley"]
+  },
+  {
+    "canonical": "Wichita Raceway Park",
+    "aliases": ["Wichita Falls Raceway Park"]
+  },
+  {
+    "canonical": "Concho Valley Dragway",
+    "aliases": ["CVD", "Concho Valley"]
   }
 ]
