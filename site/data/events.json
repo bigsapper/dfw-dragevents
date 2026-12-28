@@ -2929,31 +2929,58 @@
     "track_name": "Xtreme Raceway Park",
     "track_city": "Ferris",
     "track_state": "TX",
-    "start_date": "2027-04-06T00:00:00",
-    "end_date": "2027-04-10T23:59:59",
-    "description": "Event 1 of 4 in the 2027 Pro Mod Point Series. Presented by Money Talks Promotions (MT Promotions), founded by Matt Tucker. Series features big fields and major guaranteed payouts. Total series purse: $1,000,000.",
-    "event_driver_fee": 65,
+    "start_date": "2027-03-09T00:00:00",
+    "end_date": "2027-03-13T23:59:59",
+    "description": "Event 1 of 4 in the 2027 Pro Mod Point Series. Tue-Wed testing, Thu-Fri qualifying, Sat eliminations from 9am. Pro Mod limited to a 32-car field; lock-in required. Admission and parking TBA. Schedule subject to change. Total series purse: $1,000,000. Dates per promoter website; earlier flyer listed April 6-10.",
+    "event_driver_fee": 2,
     "event_spectator_fee": null,
-    "raw_driver_fee": "Min. payout $65,000 per Small Tire Shootout up to 32 Small Tire Cars; pay per round structure",
+    "raw_driver_fee": "Pro Mod: $2,500.00 per event ($1,000.00 non-refundable deposit due 14 days prior)",
     "raw_spectator_fee": null,
     "url": "https://www.mtpromotions.com",
     "classes": [
       {
-        "name": "10.5 Slicks N/T",
+        "name": "Pro Mod",
         "buyin_fee": null,
         "rules": []
       },
       {
-        "name": "Pro Mod",
+        "name": "Outlaw Pro Mod",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Lil Gangstas",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "28 10.5 Slicks",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Mod Bikes",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "7.0 Index",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "5.80 Index",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "5.0 Index",
         "buyin_fee": null,
         "rules": []
       }
     ],
     "confidence": 0.95,
-    "unclear_fields": [
-      "track.city",
-      "track.state"
-    ],
+    "unclear_fields": [],
     "flyers": [
       {
         "file": "million-small-tire.jpg",
@@ -2964,10 +2991,15 @@
         "file": "million-pro-mod.jpg",
         "phash": "b1f2a6ad569a582c",
         "processed_at": "2026-11-22T20:18:15.700931+00:00"
+      },
+      {
+        "file": "https://www.mtpromotions.com/blank-10",
+        "phash": null,
+        "processed_at": "2026-12-28T16:06:32.693301+00:00"
       }
     ],
     "created_at": "2026-11-22T20:18:04.361288+00:00",
-    "updated_at": "2026-11-22T20:18:15.700931+00:00"
+    "updated_at": "2026-12-28T16:06:32.693301+00:00"
   },
   {
     "id": "72c1eb45-3fb0-4928-81d8-5097568f154c",
@@ -3019,5 +3051,1523 @@
     ],
     "created_at": "2026-11-23T23:29:02.272914+00:00",
     "updated_at": "2026-11-23T23:29:02.272914+00:00"
+  },
+  {
+    "id": "c696cf73-d7eb-4c25-a382-bd110cf50de1",
+    "title": "$1,000,000 Pro Mod Point Series - Payday",
+    "event_type": "points_race",
+    "series": "$1,000,000 Pro Mod Point Series presented by Money Talks Promotions (MT Promotions)",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-05-25T00:00:00",
+    "end_date": "2027-05-29T23:59:59",
+    "description": "Event 2 of 4 in the 2027 Pro Mod Point Series. Tue-Wed testing, Thu-Fri qualifying, Sat eliminations from 9am. Pro Mod limited to a 32-car field; lock-in required. Admission and parking TBA. Schedule subject to change.",
+    "event_driver_fee": 2,
+    "event_spectator_fee": null,
+    "raw_driver_fee": "Pro Mod: $2,500.00 per event ($1,000.00 non-refundable deposit due 14 days prior)",
+    "raw_spectator_fee": null,
+    "url": "https://www.mtpromotions.com",
+    "classes": [
+      {
+        "name": "Pro Mod",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Outlaw Pro Mod",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Lil Gangstas",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "28 10.5 Slicks",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Mod Bikes",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "7.0 Index",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "5.80 Index",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "5.0 Index",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://www.mtpromotions.com/blank-10",
+        "phash": null,
+        "processed_at": "2026-12-28T16:06:32.693301+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T16:06:32.693301+00:00",
+    "updated_at": "2026-12-28T16:09:15.968439+00:00"
+  },
+  {
+    "id": "50343770-18ef-44d6-927f-90f3d5152eae",
+    "title": "$1,000,000 Pro Mod Point Series - Break the Bank",
+    "event_type": "points_race",
+    "series": "$1,000,000 Pro Mod Point Series presented by Money Talks Promotions (MT Promotions)",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-10-05T00:00:00",
+    "end_date": "2027-10-09T23:59:59",
+    "description": "Event 3 of 4 in the 2027 Pro Mod Point Series. Tue-Wed testing, Thu-Fri qualifying, Sat eliminations from 9am. Pro Mod limited to a 32-car field; lock-in required. Admission and parking TBA. Schedule subject to change.",
+    "event_driver_fee": 2,
+    "event_spectator_fee": null,
+    "raw_driver_fee": "Pro Mod: $2,500.00 per event ($1,000.00 non-refundable deposit due 14 days prior)",
+    "raw_spectator_fee": null,
+    "url": "https://www.mtpromotions.com",
+    "classes": [
+      {
+        "name": "Pro Mod",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Outlaw Pro Mod",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Lil Gangstas",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "28 10.5 Slicks",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Mod Bikes",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "7.0 Index",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "5.80 Index",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "5.0 Index",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://www.mtpromotions.com/blank-10",
+        "phash": null,
+        "processed_at": "2026-12-28T16:06:32.693301+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T16:06:32.693301+00:00",
+    "updated_at": "2026-12-28T16:09:15.968460+00:00"
+  },
+  {
+    "id": "f5a14c88-ceb4-42ad-b09e-f1bdca4d2f59",
+    "title": "$1,000,000 Pro Mod Point Series - Paid in Full",
+    "event_type": "points_race",
+    "series": "$1,000,000 Pro Mod Point Series presented by Money Talks Promotions (MT Promotions)",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-11-16T00:00:00",
+    "end_date": "2027-11-20T23:59:59",
+    "description": "Event 4 of 4 in the 2027 Pro Mod Point Series. Tue-Wed testing, Thu-Fri qualifying, Sat eliminations from 9am. Pro Mod limited to a 32-car field; lock-in required. Admission and parking TBA. Schedule subject to change.",
+    "event_driver_fee": 2,
+    "event_spectator_fee": null,
+    "raw_driver_fee": "Pro Mod: $2,500.00 per event ($1,000.00 non-refundable deposit due 14 days prior)",
+    "raw_spectator_fee": null,
+    "url": "https://www.mtpromotions.com",
+    "classes": [
+      {
+        "name": "Pro Mod",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Outlaw Pro Mod",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Lil Gangstas",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "28 10.5 Slicks",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Mod Bikes",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "7.0 Index",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "5.80 Index",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "5.0 Index",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://www.mtpromotions.com/blank-10",
+        "phash": null,
+        "processed_at": "2026-12-28T16:06:32.693301+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T16:06:32.693301+00:00",
+    "updated_at": "2026-12-28T16:09:15.968464+00:00"
+  },
+  {
+    "id": "8b5bc1e5-b404-4a03-b427-aed031ff58e6",
+    "title": "XRP Bracket Series - Points Race",
+    "event_type": "bracket",
+    "series": "XRP Bracket Series",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-04-09T00:00:00",
+    "end_date": "2027-04-10T23:59:59",
+    "description": "Save-the-date flyer. 2027 season points race.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "2027-xrp-bracket-series.jpg",
+        "phash": "e69811643adb5ab6",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:22:27.549564+00:00",
+    "updated_at": "2026-12-28T19:22:27.549564+00:00"
+  },
+  {
+    "id": "e410b5c5-35c0-4142-95a4-990a07db519a",
+    "title": "Pennington Bros. SuperBuck$ Showdown",
+    "event_type": "bracket",
+    "series": "Pennington Bros. SuperBuck$ Showdown",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-04-22T00:00:00",
+    "end_date": "2027-04-24T23:59:59",
+    "description": "Save-the-date flyer. Event 1 of 2 in 2027. The XRP Bracket Series schedule lists April 23-24 as a non-points race.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "2027-pennington-bros.jpg",
+        "phash": "d5ff40817722233b",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      },
+      {
+        "file": "2027-xrp-bracket-series.jpg",
+        "phash": "e69811643adb5ab6",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:22:27.549564+00:00",
+    "updated_at": "2026-12-28T19:22:27.549564+00:00"
+  },
+  {
+    "id": "fbebc4e5-3961-45f4-8046-48947656da23",
+    "title": "XRP Bracket Series - Points Race",
+    "event_type": "bracket",
+    "series": "XRP Bracket Series",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-05-21T00:00:00",
+    "end_date": "2027-05-22T23:59:59",
+    "description": "Save-the-date flyer. 2027 season points race.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "2027-xrp-bracket-series.jpg",
+        "phash": "e69811643adb5ab6",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:22:27.549564+00:00",
+    "updated_at": "2026-12-28T19:22:27.549564+00:00"
+  },
+  {
+    "id": "d7ddea11-9c73-4404-80bd-d486a72d1086",
+    "title": "XRP Bracket Series - Points Race",
+    "event_type": "bracket",
+    "series": "XRP Bracket Series",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-06-25T00:00:00",
+    "end_date": "2027-06-26T23:59:59",
+    "description": "Save-the-date flyer. 2027 season points race.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "2027-xrp-bracket-series.jpg",
+        "phash": "e69811643adb5ab6",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:22:27.549564+00:00",
+    "updated_at": "2026-12-28T19:22:27.549564+00:00"
+  },
+  {
+    "id": "30d50020-d03a-4dfc-be3d-e1be542359eb",
+    "title": "XRP Bracket Series - Points Race",
+    "event_type": "bracket",
+    "series": "XRP Bracket Series",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-07-23T00:00:00",
+    "end_date": "2027-07-24T23:59:59",
+    "description": "Save-the-date flyer. 2027 season points race.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "2027-xrp-bracket-series.jpg",
+        "phash": "e69811643adb5ab6",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:22:27.549564+00:00",
+    "updated_at": "2026-12-28T19:22:27.549564+00:00"
+  },
+  {
+    "id": "ab45c8b2-5206-4fda-ae08-539ec3709102",
+    "title": "XRP Bracket Series - Last Points Race",
+    "event_type": "bracket",
+    "series": "XRP Bracket Series",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-08-27T00:00:00",
+    "end_date": "2027-08-28T23:59:59",
+    "description": "Save-the-date flyer. Last points race of the 2027 season.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "2027-xrp-bracket-series.jpg",
+        "phash": "e69811643adb5ab6",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:22:27.549564+00:00",
+    "updated_at": "2026-12-28T19:22:27.549564+00:00"
+  },
+  {
+    "id": "12bb5b09-205b-42f5-9f35-c7b165d0f03a",
+    "title": "XRP Bracket Series - ET Finals",
+    "event_type": "bracket",
+    "series": "XRP Bracket Series",
+    "track_id": "texas-motorplex-tx",
+    "track_name": "Texas Motorplex",
+    "track_city": "Ennis",
+    "track_state": "TX",
+    "start_date": "2027-09-10T00:00:00",
+    "end_date": "2027-09-11T23:59:59",
+    "description": "Save-the-date flyer. ET Finals, held at the Motorplex.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "http://www.texasmotorplex.com",
+    "classes": [],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "2027-xrp-bracket-series.jpg",
+        "phash": "e69811643adb5ab6",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:22:27.549564+00:00",
+    "updated_at": "2026-12-28T19:22:27.549564+00:00"
+  },
+  {
+    "id": "8c59dbc7-03c6-4da9-a953-48cb6ed44a42",
+    "title": "Pennington Bros. SuperBuck$ Showdown",
+    "event_type": "bracket",
+    "series": "Pennington Bros. SuperBuck$ Showdown",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-10-28T00:00:00",
+    "end_date": "2027-10-30T23:59:59",
+    "description": "Save-the-date flyer. Event 2 of 2 in 2027. The XRP Bracket Series schedule lists October 29-30 as a non-points race.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "2027-pennington-bros.jpg",
+        "phash": "d5ff40817722233b",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      },
+      {
+        "file": "2027-xrp-bracket-series.jpg",
+        "phash": "e69811643adb5ab6",
+        "processed_at": "2026-12-28T19:22:27.549564+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:22:27.549564+00:00",
+    "updated_at": "2026-12-28T19:22:27.549564+00:00"
+  },
+  {
+    "id": "f3a9aa21-cb64-452f-9f21-3d13d9db3842",
+    "title": "TMCCC Race #1 Xtreme Raceway Park",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-03-21T00:00:00",
+    "end_date": "2027-03-21T23:59:59",
+    "description": "Event runs 9am-5pm. Track address: 1800 South I-45 Service Rd., Ferris, TX 75125\nhttps://www.xtremeracewaypark.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.85,
+    "unclear_fields": [
+      "fees"
+    ],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:24.594652+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:24.594652+00:00",
+    "updated_at": "2026-12-28T19:38:24.594652+00:00"
+  },
+  {
+    "id": "7e21d653-2b5b-4cdf-8c2d-121ab71870a3",
+    "title": "TMCCC Race #2 Little River Dragway",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "little-river-dragway-tx",
+    "track_name": "Little River Dragway",
+    "track_city": "Holland",
+    "track_state": "TX",
+    "start_date": "2027-04-03T00:00:00",
+    "end_date": "2027-04-03T23:59:59",
+    "description": "4 Points 1st Round. Event runs from 3pm to 12am (midnight).\n4 Points 1st Round\nhttps://www.littleriverdragway.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.littleriverdragway.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:27.701196+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:27.701196+00:00",
+    "updated_at": "2026-12-28T19:38:27.701196+00:00"
+  },
+  {
+    "id": "4eabc4d5-dd09-4109-9492-7f5d30b89d05",
+    "title": "TMCCC Race #3 Wichita Raceway Park",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "wichita-falls-tx",
+    "track_name": "Wichita Raceway Park",
+    "track_city": "Iowa Park",
+    "track_state": "TX",
+    "start_date": "2027-04-11T00:00:00",
+    "end_date": "2027-04-11T23:59:59",
+    "description": "4 points 1st round\nhttps://www.wichitaracewaypark.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.wichitaracewaypark.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:30.445183+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:30.445183+00:00",
+    "updated_at": "2026-12-28T19:38:30.445183+00:00"
+  },
+  {
+    "id": "9515f41b-0ee2-4fb6-890b-a3622dc5d998",
+    "title": "TMCCC Race #4 Xtreme Raceway Park",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-04-25T00:00:00",
+    "end_date": "2027-04-25T23:59:59",
+    "description": "https://www.xtremeracewaypark.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:33.181237+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:33.181237+00:00",
+    "updated_at": "2026-12-28T19:38:33.181237+00:00"
+  },
+  {
+    "id": "7d1a2556-4b8f-4e3d-b7ef-348d547f2f01",
+    "title": "TMCCC Race #5 Thunder Valley Raceway Park",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "thunder-valley-ok",
+    "track_name": "Thunder Valley Raceway Park",
+    "track_city": "Lexington",
+    "track_state": "OK",
+    "start_date": "2027-05-16T00:00:00",
+    "end_date": "2027-05-16T23:59:59",
+    "description": "1/4 Mile track. 4 points awarded for 1st round placement.\n1/4 Mile\n4 points 1st round\nhttps://www.thundervalleyracewaypark.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.thundervalleyracewaypark.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:36.104266+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:36.104266+00:00",
+    "updated_at": "2026-12-28T19:38:36.104266+00:00"
+  },
+  {
+    "id": "34ee1afd-2f25-4bcb-8a94-b4e05d0e9a0e",
+    "title": "TMCCC Race #6 Xtreme Raceway Park",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-06-13T00:00:00",
+    "end_date": "2027-06-13T23:59:59",
+    "description": "Race is part of TMCCC series. Track address: 1800 S I45 Service road, Ferris TX 75125\nhttps://www.xtremeracewaypark.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:39.163022+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:39.163022+00:00",
+    "updated_at": "2026-12-28T19:38:39.163022+00:00"
+  },
+  {
+    "id": "feec4f96-8846-4cbd-9b72-e8e447a22597",
+    "title": "TMCCC Race #7 Texas Motorplex",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "texas-motorplex-tx",
+    "track_name": "Texas Motorplex",
+    "track_city": "Ennis",
+    "track_state": "TX",
+    "start_date": "2027-06-19T00:00:00",
+    "end_date": "2027-06-19T23:59:59",
+    "description": "Event runs 8am-4pm. Located at 7500 W HWY 287, Ennis TX 75119. Part of TMCCC (Texas Muscle Car Club Challenge) series.\nhttps://www.texasmotorplex.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.texasmotorplex.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.92,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:42.290008+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:42.290008+00:00",
+    "updated_at": "2026-12-28T19:38:42.290008+00:00"
+  },
+  {
+    "id": "9c558f0b-e161-4bf2-b5b7-d9ab9f19cd22",
+    "title": "TMCCC Race #8 Wichita Raceway Park",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "wichita-falls-tx",
+    "track_name": "Wichita Raceway Park",
+    "track_city": "Iowa Park",
+    "track_state": "TX",
+    "start_date": "2027-06-27T00:00:00",
+    "end_date": "2027-06-27T23:59:59",
+    "description": "4 points 1st round\nhttps://www.wichitaracewaypark.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.wichitaracewaypark.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:45.033435+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:45.033435+00:00",
+    "updated_at": "2026-12-28T19:38:45.033435+00:00"
+  },
+  {
+    "id": "e8a937e7-6a29-4db2-a2f1-f80f3ec1b6af",
+    "title": "TMCCC Race #9 Texas Motorplex",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "texas-motorplex-tx",
+    "track_name": "Texas Motorplex",
+    "track_city": "Ennis",
+    "track_state": "TX",
+    "start_date": "2027-08-29T00:00:00",
+    "end_date": "2027-08-29T23:59:59",
+    "description": "Day race. Engine diaper required if running 6.50 or faster.",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "http://www.texasmotorplex.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:48.096022+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:48.096022+00:00",
+    "updated_at": "2026-12-28T19:51:26.686562+00:00"
+  },
+  {
+    "id": "16354e83-900e-4a5f-826c-3e64de76e477",
+    "title": "TMCCC Race #10 Concho Valley Dragway",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "concho-valley-dragway-tx",
+    "track_name": "Concho Valley Dragway",
+    "track_city": "San Angelo",
+    "track_state": "TX",
+    "start_date": "2027-09-25T00:00:00",
+    "end_date": "2027-09-25T23:59:59",
+    "description": "4 Points 1st round. Event runs 3pm - 11pm on Saturday.\n4 Points 1st round",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.facebook.com/p/Concho-Valley-Dragway-61559877147976/",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.92,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:51.241148+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:51.241148+00:00",
+    "updated_at": "2026-12-28T19:38:51.241148+00:00"
+  },
+  {
+    "id": "d49b9eb8-f5dd-43ea-ab5b-587494d18adf",
+    "title": "TMCCC Race #11 Thunder Valley Raceway Park",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "thunder-valley-ok",
+    "track_name": "Thunder Valley Raceway Park",
+    "track_city": "Lexington",
+    "track_state": "OK",
+    "start_date": "2027-10-03T00:00:00",
+    "end_date": "2027-10-03T23:59:59",
+    "description": "1/4 Mile track. 4 Points 1st Round event. Track address: 10500 48th St., Lexington OK 73051\n1/4 Mile\n4 Points 1st Round\nhttps://www.thundervalleyracewaypark.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.thundervalleyracewaypark.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:54.733300+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:54.733300+00:00",
+    "updated_at": "2026-12-28T19:38:54.733300+00:00"
+  },
+  {
+    "id": "f62c3c7f-76f8-4eb9-b758-d1302d1701ca",
+    "title": "TMCCC Race #12 Little River Dragway",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "little-river-dragway-tx",
+    "track_name": "Little River Dragway",
+    "track_city": "Holland",
+    "track_state": "TX",
+    "start_date": "2027-10-09T00:00:00",
+    "end_date": "2027-10-09T23:59:59",
+    "description": "4 Points 1st Round. Address: 13550 State Hwy 95, Holland TX 76534\n4 Points 1st Round\nhttps://www.littleriverdragway.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.littleriverdragway.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.95,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:38:57.711206+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:38:57.711206+00:00",
+    "updated_at": "2026-12-28T19:38:57.711206+00:00"
+  },
+  {
+    "id": "0dde0f0b-1a38-43ff-bcbb-45779721885f",
+    "title": "TMCCC Race #13 Xtreme Raceway Park",
+    "event_type": "points_race",
+    "series": "TMCCC",
+    "track_id": "xtreme-tx",
+    "track_name": "Xtreme Raceway Park",
+    "track_city": "Ferris",
+    "track_state": "TX",
+    "start_date": "2027-11-07T00:00:00",
+    "end_date": "2027-11-07T23:59:59",
+    "description": "Big Dog Race to follow regular race. Operating hours 9am - 6pm.\nhttps://www.xtremeracewaypark.com",
+    "event_driver_fee": null,
+    "event_spectator_fee": null,
+    "raw_driver_fee": null,
+    "raw_spectator_fee": null,
+    "url": "https://www.xtremeracewaypark.com",
+    "classes": [
+      {
+        "name": "Stock Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Street Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "King Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "EV Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Competition Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Modified Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Electronics",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "Super Pro Muscle",
+        "buyin_fee": null,
+        "rules": []
+      },
+      {
+        "name": "CA$H Bracket",
+        "buyin_fee": null,
+        "rules": []
+      }
+    ],
+    "confidence": 0.85,
+    "unclear_fields": [],
+    "flyers": [
+      {
+        "file": "https://tmccc.org/events",
+        "phash": null,
+        "processed_at": "2026-12-28T19:39:00.580444+00:00"
+      }
+    ],
+    "created_at": "2026-12-28T19:39:00.580444+00:00",
+    "updated_at": "2026-12-28T19:39:00.580444+00:00"
   }
 ]
