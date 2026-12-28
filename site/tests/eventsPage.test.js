@@ -92,9 +92,19 @@ describe('events page controller', () => {
     trackTwoButton.click();
     await new Promise((resolve) => setTimeout(resolve, 20));
 
-    expect(trackTwoButton.classList.contains('active')).toBe(true);
+    // Re-query: loading events rebuilds the track buttons
+    const activeTracks = () => [...document.querySelectorAll('#track-filters .active')].map((b) => b.dataset.track);
+    expect(activeTracks()).toEqual(['track-two']);
     expect(document.querySelectorAll('#events-list .card')).toHaveLength(1);
     expect(document.getElementById('events-list').textContent).toContain('Track Two Event');
+
+    document.querySelector('[data-filter="all"]').click();
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    expect(activeTracks()).toEqual(['track-two']);
+
+    document.querySelector('#track-filters [data-track="all"]').click();
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    expect(activeTracks()).toEqual(['all']);
   });
 
   it('should log fetch errors without throwing', async () => {

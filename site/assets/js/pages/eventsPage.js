@@ -31,7 +31,7 @@ function applyEventFilters(events, filter, trackFilter) {
 export async function loadEventsList(filter = 'upcoming', trackFilter = 'all') {
   try {
     const { events, availableTracks, resolvedTrackFilters } = await loadEventsData();
-    renderTrackFilters(resolvedTrackFilters);
+    renderTrackFilters(resolvedTrackFilters, trackFilter);
 
     const filteredEvents = applyEventFilters(events, filter, trackFilter);
     const trackMap = new Map(availableTracks.map(t => [toTrackKey(t.id), t.name]));

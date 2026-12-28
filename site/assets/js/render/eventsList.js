@@ -1,15 +1,17 @@
 import { formatDateRange } from '../domain/dates.js';
 import { getTrackName, toTrackKey } from '../domain/tracks.js';
 
-export function renderTrackFilters(trackFilters) {
+export function renderTrackFilters(trackFilters, activeTrack = 'all') {
   const container = document.getElementById('track-filters');
   if (!container) return;
 
   container.innerHTML = '';
 
+  const activeKey = toTrackKey(activeTrack);
   const allButton = document.createElement('button');
   allButton.type = 'button';
-  allButton.className = 'btn btn-outline-info active';
+  allButton.className = 'btn btn-outline-info';
+  allButton.classList.toggle('active', activeKey === 'all');
   allButton.setAttribute('data-track', 'all');
   allButton.textContent = 'All Tracks';
   container.appendChild(allButton);
@@ -18,6 +20,7 @@ export function renderTrackFilters(trackFilters) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'btn btn-outline-info';
+    button.classList.toggle('active', activeKey === toTrackKey(track.id));
     button.setAttribute('data-track', toTrackKey(track.id));
     button.textContent = track.label;
     container.appendChild(button);
