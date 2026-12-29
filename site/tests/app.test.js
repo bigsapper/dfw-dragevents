@@ -9,6 +9,7 @@ describe('public app module', () => {
       formatDateRange: expect.any(Function),
       formatDateTime: expect.any(Function),
       generateICS: expect.any(Function),
+      initializeDatasetStats: expect.any(Function),
       initializeEventDetail: expect.any(Function),
       initializeEventsList: expect.any(Function),
       isSafeUrl: expect.any(Function),
