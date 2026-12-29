@@ -2,6 +2,13 @@
 
 Static site for displaying drag racing events in the Dallas-Fort Worth area.
 
+## Pages
+
+- `index.html` - Monthly event calendar that opens on the month of the next event, with a Today button. Xtreme Raceway Park is green and Texas Motorplex is red (set in `assets/js/pages/homeCalendar.js`).
+- `events.html` - Event list with date and track filters
+- `event.html` - Event details with calendar download
+- `about.html`, `about-technical.html` - Project information and dataset statistics
+
 ## Data Model
 
 The frontend consumes:
@@ -55,10 +62,16 @@ npm run test:coverage
 
 Coverage output is written to `coverage/`.
 
+Run the browser smoke test (Playwright):
+
+```bash
+npm run test:e2e
+```
+
 Coverage as of 2026-12-29:
 
 - `app.js` - 100% statements, 100% branches, 100% functions, 100% lines
-- Overall frontend - 98.03% statements, 90.16% branches, 98.71% functions, 100% lines
+- Overall frontend - 98.49% statements, 90.49% branches, 99% functions, 100% lines
 
 ## Dataset Sync
 
@@ -93,6 +106,8 @@ site/
 ├── package.json     # Frontend scripts and dependencies
 ├── server.js        # Local Node development server
 ├── scripts/         # Data sync tooling
+├── tests/           # Unit tests
+├── e2e/             # Browser smoke test
 └── vitest.config.js # Test configuration
 ```
 

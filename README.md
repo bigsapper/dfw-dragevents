@@ -17,6 +17,8 @@ The active site is a static frontend backed by committed JSON data files:
 The site no longer depends on `site/data/tracks.json`. Track metadata needed by the UI is embedded directly in each event record.
 The raw source dataset is maintained separately in the [`bigsapper/drag-events-aggregator`](https://github.com/bigsapper/drag-events-aggregator) repository.
 
+The home page shows a monthly event calendar. It opens on the month of the next event, has a Today button, and colors Xtreme Raceway Park green and Texas Motorplex red. The Events page lists events with date and track filters.
+
 ## Prerequisites
 
 ### Required Tools
@@ -133,7 +135,7 @@ The `deploy` target runs the active AWS Python deployment script with `--skip-bu
 - Test files: `site/tests/*.test.js`
 - Latest measured coverage (`npm run test:coverage` on 2026-12-29):
   - `app.js`: 100% statements, 100% branches, 100% functions, 100% lines
-  - Overall frontend: 98.03% statements, 90.16% branches, 98.71% functions, 100% lines
+  - Overall frontend: 98.49% statements, 90.49% branches, 99% functions, 100% lines
 
 Coverage reports are written to `site/coverage/` when you run `npm run test:coverage`.
 

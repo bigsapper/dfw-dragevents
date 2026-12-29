@@ -32,7 +32,7 @@ make coverage
 Frontend coverage as of 2026-12-29:
 
 - `app.js` - 100% statements, 100% branches, 100% functions, 100% lines
-- Overall frontend - 98.03% statements, 90.16% branches, 98.71% functions, 100% lines
+- Overall frontend - 98.49% statements, 90.49% branches, 99% functions, 100% lines
 
 ### Start the Site Locally
 ```bash
