@@ -29,10 +29,10 @@ make test
 make coverage
 ```
 
-Current measured frontend coverage:
+Frontend coverage as of 2026-12-29:
 
-- `app.js` - 93.85% statements, 83.52% branches, 95.23% functions, 94.71% lines
-- Overall frontend - 93.92% statements, 84.45% branches, 96.15% functions, 95.27% lines
+- `app.js` - 100% statements, 100% branches, 100% functions, 100% lines
+- Overall frontend - 98.03% statements, 90.16% branches, 98.71% functions, 100% lines
 
 ### Start the Site Locally
 ```bash

@@ -108,12 +108,12 @@ npm test
 npm run test:coverage
 ```
 
-Current synced dataset snapshot (`npm run sync:data` on 2026-04-22):
+Current synced dataset snapshot (`npm run sync:data` on 2026-12-29):
 
-- 50 total events
-- 41 upcoming events as of 2026-04-22
+- 77 total events
+- 26 upcoming events as of 2026-12-29
 - 8 unique tracks represented in `site/data/events.json`
-- 2026 schedule data currently in the checked-in site snapshot
+- 2026 and 2027 schedule data currently in the checked-in site snapshot
 
 ### Deploy to Production
 ```bash
@@ -130,14 +130,10 @@ The `deploy` target runs the active AWS Python deployment script with `--skip-bu
 ## Frontend Testing
 
 - Framework: Vitest
-- Test files:
-  - `site/assets/js/app.test.js`
-  - `site/assets/js/calendar.test.js`
-  - `site/assets/js/filters.test.js`
-  - `site/assets/js/year.test.js`
-- Latest measured coverage (`npm run test:coverage`):
-  - `app.js`: 93.85% statements, 83.52% branches, 95.23% functions, 94.71% lines
-  - Overall frontend: 93.92% statements, 84.45% branches, 96.15% functions, 95.27% lines
+- Test files: `site/tests/*.test.js`
+- Latest measured coverage (`npm run test:coverage` on 2026-12-29):
+  - `app.js`: 100% statements, 100% branches, 100% functions, 100% lines
+  - Overall frontend: 98.03% statements, 90.16% branches, 98.71% functions, 100% lines
 
 Coverage reports are written to `site/coverage/` when you run `npm run test:coverage`.
 

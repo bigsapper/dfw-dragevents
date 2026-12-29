@@ -55,10 +55,10 @@ npm run test:coverage
 
 Coverage output is written to `coverage/`.
 
-Current measured coverage:
+Coverage as of 2026-12-29:
 
-- `app.js` - 93.85% statements, 83.52% branches, 95.23% functions, 94.71% lines
-- Overall frontend - 93.92% statements, 84.45% branches, 96.15% functions, 95.27% lines
+- `app.js` - 100% statements, 100% branches, 100% functions, 100% lines
+- Overall frontend - 98.03% statements, 90.16% branches, 98.71% functions, 100% lines
 
 ## Dataset Sync
 
@@ -70,19 +70,16 @@ npm run sync:data
 
 This updates `data/events.json` and `data/events.schema.json`. If the upstream source is temporarily unreachable, it falls back to the checked-in cached copies of those files. It does not overwrite `data/tracks-filter.json`.
 
-Current synced snapshot as of 2026-04-22:
+Current synced snapshot as of 2026-12-29:
 
-- 50 total events
-- 41 upcoming events
+- 77 total events
+- 26 upcoming events
 - 8 unique tracks
-- 40 events with one or more listed classes
+- 58 events with one or more listed classes
 
 ## Test Files
 
-- `assets/js/app.test.js` - Integration tests for app logic
-- `assets/js/calendar.test.js` - Calendar download tests
-- `assets/js/filters.test.js` - Date filtering tests
-- `assets/js/year.test.js` - Footer year tests
+Tests live in `tests/`, one `*.test.js` file per area of the frontend.
 
 ## File Structure
 
