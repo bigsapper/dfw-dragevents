@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2026-12-29] - Home Page Event Calendar
+
+### Added
+- Monthly event calendar on the home page that opens on the month of the next event
+- Today button to jump to the current month
+- Green calendar entries for Xtreme Raceway Park and red for Texas Motorplex
+
+### Changed
+- The home page shows the calendar in place of the upcoming events list
+
+---
+
 ## [2026-02-11] - Replace Python with Native Node.js Dev Server
 
 ### Added

@@ -11,6 +11,7 @@ describe('public app module', () => {
       generateICS: expect.any(Function),
       initializeDatasetStats: expect.any(Function),
       initializeEventDetail: expect.any(Function),
+      initializeHomeCalendar: expect.any(Function),
       initializeEventsList: expect.any(Function),
       isSafeUrl: expect.any(Function),
       loadEventDetail: expect.any(Function),
