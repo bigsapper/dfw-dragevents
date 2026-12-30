@@ -83,7 +83,18 @@ function renderCalendarButton(event) {
   }
 }
 
+function setCanonicalUrl(event) {
+  let canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) {
+    canonical = document.createElement('link');
+    canonical.rel = 'canonical';
+    document.head.appendChild(canonical);
+  }
+  canonical.href = `https://dfw-dragevents.com/event.html?id=${encodeURIComponent(event.id)}`;
+}
+
 function updatePageMetadata(event) {
+  setCanonicalUrl(event);
   document.title = `${event.title} | DFW Drag Racing Events`;
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) {
@@ -127,6 +138,16 @@ function renderStructuredData(event, availableTracks) {
   if (schemaScript) {
     schemaScript.textContent = JSON.stringify(buildEventSchema(event, availableTracks), null, 2);
   }
+}
+
+export function renderEventNotFound() {
+  document.getElementById('ev-title').textContent = 'Event not found';
+  document.title = 'Event Not Found | DFW Drag Racing Events';
+
+  const robots = document.createElement('meta');
+  robots.name = 'robots';
+  robots.content = 'noindex';
+  document.head.appendChild(robots);
 }
 
 export function renderEventDetail(event, availableTracks) {

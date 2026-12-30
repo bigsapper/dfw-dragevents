@@ -53,6 +53,13 @@ Prints the manual CloudFront setup checklist.
 python3 configure_cloudfront_simple.py
 ```
 
+### `setup_www_redirect.py`
+Publishes the CloudFront Function in `cloudfront-www-redirect.js` and attaches it to the distribution, so `www.dfw-dragevents.com` returns a 301 to `dfw-dragevents.com`. Safe to rerun after editing the function.
+
+```bash
+python3 setup_www_redirect.py
+```
+
 ## Common Workflow
 
 ### Deploy

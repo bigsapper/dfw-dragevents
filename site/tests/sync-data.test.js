@@ -5,6 +5,7 @@ import {
   isRecoverableSyncError,
   loadRemoteJSON,
   parseFee,
+  buildSitemap,
   syncData,
   toEndDate,
   toStartDate,
@@ -174,6 +175,20 @@ describe('sync data remote loading', () => {
   });
 });
 
+describe('sitemap generation', () => {
+  it('should list static pages and one URL per event', () => {
+    const xml = buildSitemap([
+      { id: 'event-1', updated_at: '2026-03-04T12:00:00Z' },
+      { id: 'a&b' }
+    ]);
+
+    expect(xml).toContain('<loc>https://dfw-dragevents.com/events.html</loc>');
+    expect(xml).toContain('<loc>https://dfw-dragevents.com/event.html?id=event-1</loc>\n    <lastmod>2026-03-04</lastmod>');
+    expect(xml).toContain('<loc>https://dfw-dragevents.com/event.html?id=a%26b</loc>\n  </url>');
+    expect(xml).not.toContain('<loc>https://dfw-dragevents.com/event.html</loc>');
+  });
+});
+
 describe('sync data orchestration', () => {
   it('should use cached data when upstream sync has a recoverable failure', async () => {
     const consoleImpl = { warn: vi.fn(), log: vi.fn() };
@@ -221,6 +236,7 @@ describe('sync data orchestration', () => {
     );
     expect(writeFileImpl).toHaveBeenCalledWith(expect.stringContaining('events.json'), expect.stringContaining('"event-1"'));
     expect(writeFileImpl).toHaveBeenCalledWith(expect.stringContaining('events.schema.json'), expect.stringContaining('"array"'));
+    expect(writeFileImpl).toHaveBeenCalledWith(expect.stringContaining('sitemap.xml'), expect.stringContaining('event.html?id=event-1'));
   });
 
   it('should classify recoverable sync errors by message prefix', () => {

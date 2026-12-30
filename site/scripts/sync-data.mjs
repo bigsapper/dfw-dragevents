@@ -32,6 +32,14 @@ const FETCH_RETRY_DELAY_MS = Number.parseInt(process.env.DRAG_EVENTS_FETCH_RETRY
 const EVENTS_FILE = path.join(dataDir, 'events.json');
 const SCHEMA_FILE = path.join(dataDir, 'events.schema.json');
 const execFile = promisify(execFileCallback);
+const SITEMAP_FILE = path.join(siteDir, 'sitemap.xml');
+const SITE_URL = 'https://dfw-dragevents.com';
+const STATIC_PAGES = [
+  { path: '/', changefreq: 'weekly', priority: '1.0' },
+  { path: '/events.html', changefreq: 'weekly', priority: '0.9' },
+  { path: '/about.html', changefreq: 'monthly', priority: '0.5' },
+  { path: '/about-technical.html', changefreq: 'monthly', priority: '0.4' }
+];
 
 export function fail(message) {
   throw new Error(message);
@@ -269,6 +277,35 @@ export function transformEvents(events) {
   }));
 }
 
+function toSitemapEntry(fields) {
+  const lines = Object.entries(fields)
+    .filter(([, value]) => value)
+    .map(([tag, value]) => `    <${tag}>${value}</${tag}>`);
+  return ['  <url>', ...lines, '  </url>'].join('\n');
+}
+
+export function buildSitemap(events) {
+  const staticEntries = STATIC_PAGES.map(({ path: pagePath, changefreq, priority }) =>
+    toSitemapEntry({ loc: `${SITE_URL}${pagePath}`, changefreq, priority })
+  );
+  // encodeURIComponent leaves no characters that need XML escaping except the apostrophe.
+  const eventEntries = events.map((event) =>
+    toSitemapEntry({
+      loc: `${SITE_URL}/event.html?id=${encodeURIComponent(event.id).replace(/'/g, '%27')}`,
+      lastmod: /^\d{4}-\d{2}-\d{2}/.exec(event.updated_at || '')?.[0]
+    })
+  );
+
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...staticEntries,
+    ...eventEntries,
+    '</urlset>',
+    ''
+  ].join('\n');
+}
+
 export async function fetchJSON(
   url,
   {
@@ -425,6 +462,7 @@ export async function syncData({
   await mkdirImpl(dataDir, { recursive: true });
   await writeFileImpl(EVENTS_FILE, `${JSON.stringify(events, null, 2)}\n`);
   await writeFileImpl(SCHEMA_FILE, `${JSON.stringify(schema, null, 2)}\n`);
+  await writeFileImpl(SITEMAP_FILE, buildSitemap(events));
 
   consoleImpl.log(`Synced ${events.length} events from upstream dataset.`);
 }

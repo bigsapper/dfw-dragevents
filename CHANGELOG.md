@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2026-12-30] - Search Indexing Fixes
+
+### Added
+- `npm run sync:data` generates `sitemap.xml` with one entry per event
+- CloudFront Function that redirects `www.dfw-dragevents.com` to `dfw-dragevents.com`
+
+### Fixed
+- Each event page now has its own canonical URL instead of all sharing `event.html`
+- Missing or unknown event ids show "Event not found" and are marked `noindex`
+
+---
+
 ## [2026-12-29] - Home Page Event Calendar
 
 ### Added

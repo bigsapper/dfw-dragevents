@@ -53,6 +53,33 @@ function renderDetailDom() {
 }
 
 describe('event detail page controller', () => {
+  afterEach(() => {
+    document.head.innerHTML = '';
+  });
+
+  it('should set a canonical URL specific to the event', async () => {
+    renderDetailDom();
+    window.history.replaceState({}, '', '?id=event-1');
+    global.fetch = createMockFetch([event]);
+
+    await loadEventDetail();
+
+    expect(document.querySelector('link[rel="canonical"]').href)
+      .toBe('https://dfw-dragevents.com/event.html?id=event-1');
+    expect(document.querySelector('meta[name="robots"]')).toBeNull();
+  });
+
+  it.each(['', '?id=missing'])('should noindex when no event matches "%s"', async (search) => {
+    renderDetailDom();
+    Object.defineProperty(window, 'location', { value: { search }, writable: true });
+    global.fetch = createMockFetch([event]);
+
+    await loadEventDetail();
+
+    expect(document.getElementById('ev-title').textContent).toBe('Event not found');
+    expect(document.querySelector('meta[name="robots"]').content).toBe('noindex');
+  });
+
   beforeEach(() => {
     renderDetailDom();
     Object.defineProperty(window, 'location', {
@@ -100,7 +127,7 @@ describe('event detail page controller', () => {
     expect(document.getElementById('download-calendar').style.display).toBe('none');
   });
 
-  it('should return early when no event id exists or the event is not found', async () => {
+  it('should show not found when no event id exists or the event is not found', async () => {
     window.location = { search: '' };
     await loadEventDetail();
     expect(global.fetch).not.toHaveBeenCalled();
@@ -108,7 +135,7 @@ describe('event detail page controller', () => {
     window.location = { search: '?id=missing' };
     global.fetch = createMockFetch([]);
     await loadEventDetail();
-    expect(document.getElementById('ev-title').textContent).toBe('');
+    expect(document.getElementById('ev-title').textContent).toBe('Event not found');
   });
 
   it('should initialize only when the detail page marker exists', async () => {
